@@ -1,3 +1,4 @@
+
 name: Build ONYX MOD APK
 
 on:
@@ -22,6 +23,13 @@ jobs:
 
       - name: Extract project
         run: unzip -o ONYX_MOD_ANDROID_PROJECT_READY.zip -d project
+
+      - name: Add Firebase Config
+        run: cp google-services.json project/app/google-services.json
+
+      - name: Get SHA-1 Fingerprint
+        working-directory: project
+        run: gradle signingReport
 
       - name: Build APK
         working-directory: project
