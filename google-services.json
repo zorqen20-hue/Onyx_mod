@@ -12,7 +12,20 @@
           "package_name": "com.onyxmod.app"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "1009051601962-ul6umjf6foaslnnlss8vjmme6vlpeb6b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.onyxmod.app",
+            "certificate_hash": "e448d3c5b2e4564b71a6667383ebb25f00ba2239"
+          }
+        },
+        {
+          "client_id": "1009051601962-onfipuv74i53tpjgq2uu7u2s1b6hesnj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyArVfcI9BAhCsqoM5KznHwI-Gh3ppq6DdI"
@@ -20,7 +33,12 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1009051601962-onfipuv74i53tpjgq2uu7u2s1b6hesnj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }
