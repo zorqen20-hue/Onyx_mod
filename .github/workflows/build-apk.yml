@@ -46,6 +46,11 @@ jobs:
       - name: Add Firebase Config
         run: cp google-services.json project/app/google-services.json
 
+      - name: Verify Firebase Config
+        run: |
+          test -f project/app/google-services.json
+          echo "Firebase configuration found"
+
       - name: Get SHA-1 Fingerprint
         working-directory: project
         run: gradle signingReport
